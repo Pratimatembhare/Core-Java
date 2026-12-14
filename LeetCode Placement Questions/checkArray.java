@@ -1,4 +1,4 @@
-package Array2ndSeries;
+
 
 public class checkArray {
     public static void main(String[]args){
